@@ -1,0 +1,3285 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-11-30",
+  "total_recipes": 100,
+  "recipes": [
+    {
+      "id": "r001",
+      "title": "Aloo Bhujia",
+      "description": "Simple spiced potato stir-fry, a staple side dish in Indian households.",
+      "servings": 2,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "potato",
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "cumin"
+      ],
+      "steps": [
+        "Peel and dice potatoes into small cubes. Finely chop the onion.",
+        "Heat oil in a pan, add cumin seeds and let them splutter.",
+        "Add chopped onions and saut\u00e9 until translucent.",
+        "Add potato cubes, turmeric, salt, and mix well. Cover and cook on low heat for 12-15 minutes, stirring occasionally.",
+        "Garnish with fresh coriander and green chillies if using. Serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r002",
+      "title": "Tomato Rice",
+      "description": "Tangy and flavourful one-pot rice dish made with fresh tomatoes.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "tomato",
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Wash and soak rice for 20 minutes, then drain.",
+        "Heat oil in a pot, add finely chopped onions and saut\u00e9 until golden.",
+        "Add chopped tomatoes, turmeric, chilli powder, salt and cook until tomatoes soften.",
+        "Add the drained rice and 2 cups of water. Bring to a boil, then cover and simmer on low heat for 15 minutes.",
+        "Fluff with a fork, garnish with coriander and serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r003",
+      "title": "Paneer Bhurji",
+      "description": "Scrambled paneer cooked with onions, tomatoes, and aromatic spices.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "paneer",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander",
+        "bell_pepper"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "garam_masala"
+      ],
+      "steps": [
+        "Crumble the paneer into small pieces. Finely chop onion and tomato.",
+        "Heat oil in a pan, add chopped onions and saut\u00e9 until golden.",
+        "Add green chillies and tomatoes, cook until tomatoes turn mushy.",
+        "Add crumbled paneer, turmeric, salt, and garam masala. Mix well and cook for 3-4 minutes.",
+        "Garnish with fresh coriander and serve hot with bread or roti."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r004",
+      "title": "Egg Curry",
+      "description": "Hard-boiled eggs simmered in a rich onion-tomato gravy.",
+      "servings": 3,
+      "time_minutes": 30,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": false,
+      "required": [
+        "egg",
+        "onion",
+        "tomato",
+        "ginger",
+        "garlic"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "garam_masala"
+      ],
+      "steps": [
+        "Hard-boil eggs, peel and make small slits on them. Set aside.",
+        "Heat oil, add finely chopped onions and saut\u00e9 until deep golden.",
+        "Add ginger-garlic paste and cook for a minute until fragrant.",
+        "Add chopped tomatoes, turmeric, chilli powder, salt and cook until oil separates.",
+        "Add water to make a gravy, bring to a boil, then add eggs. Simmer for 10 minutes.",
+        "Finish with garam masala and fresh coriander. Serve with rice or bread."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r005",
+      "title": "Baingan Bharta",
+      "description": "Smoky roasted eggplant mash cooked with onions, tomatoes, and spices.",
+      "servings": 3,
+      "time_minutes": 40,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "brinjal",
+        "onion",
+        "tomato",
+        "garlic"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "cumin",
+        "turmeric"
+      ],
+      "steps": [
+        "Roast the whole brinjal over an open flame or in the oven until the skin is charred and flesh is soft.",
+        "Peel off the charred skin under running water and mash the flesh.",
+        "Heat oil in a pan, add cumin seeds, then finely chopped onions. Saut\u00e9 until golden.",
+        "Add minced garlic, green chillies, and cook for a minute.",
+        "Add chopped tomatoes, turmeric, salt and cook until oil separates.",
+        "Add the mashed brinjal, mix well, and cook for 5-7 minutes. Garnish with coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r006",
+      "title": "Bhindi Masala",
+      "description": "Crispy okra stir-fried with onions and aromatic spices.",
+      "servings": 2,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "okra",
+        "onion"
+      ],
+      "optional": [
+        "tomato",
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "cumin"
+      ],
+      "steps": [
+        "Wash okra, pat dry thoroughly, and cut into 1-inch pieces.",
+        "Heat oil in a pan, add cumin seeds, then sliced onions. Saut\u00e9 until light brown.",
+        "Add okra pieces and stir-fry on medium-high heat for 8-10 minutes without covering.",
+        "Add turmeric, chilli powder, salt and cook for another 5 minutes until okra is crispy.",
+        "Garnish with coriander and serve hot with roti."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r007",
+      "title": "Egg Fried Rice",
+      "description": "Quick Indo-Chinese style fried rice with scrambled eggs and vegetables.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": false,
+      "required": [
+        "rice",
+        "egg",
+        "onion"
+      ],
+      "optional": [
+        "bell_pepper",
+        "carrot",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper"
+      ],
+      "steps": [
+        "Use pre-cooked and cooled rice for best results.",
+        "Heat oil in a wok, scramble eggs and set aside.",
+        "In the same wok, saut\u00e9 chopped onions and diced vegetables on high heat for 2-3 minutes.",
+        "Add the rice, salt, pepper, and toss well on high heat.",
+        "Add back the scrambled eggs, mix everything together, and serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r008",
+      "title": "Paneer Tikka",
+      "description": "Marinated paneer cubes grilled or pan-fried until charred and smoky.",
+      "servings": 2,
+      "time_minutes": 30,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "paneer",
+        "bell_pepper",
+        "onion"
+      ],
+      "optional": [
+        "lemon",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "chilli_powder",
+        "garam_masala",
+        "turmeric"
+      ],
+      "steps": [
+        "Cut paneer, bell pepper, and onion into 1-inch cubes.",
+        "Make a marinade with oil, chilli powder, turmeric, garam masala, salt, and lemon juice.",
+        "Coat paneer and vegetables in the marinade. Rest for 15 minutes.",
+        "Thread onto skewers or arrange on a baking tray.",
+        "Grill, bake at 220\u00b0C, or pan-fry until charred spots appear on all sides.",
+        "Garnish with coriander and serve with green chutney."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r009",
+      "title": "Aloo Paratha",
+      "description": "Stuffed potato flatbread, a beloved North Indian breakfast.",
+      "servings": 4,
+      "time_minutes": 35,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "potato",
+        "bread",
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander",
+        "ginger"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "cumin",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Boil and mash potatoes. Mix in finely chopped onion, green chilli, coriander, cumin, chilli powder, and salt.",
+        "Divide bread dough (or use store-bought) into equal balls.",
+        "Roll each ball, place potato filling in the center, seal and roll out gently.",
+        "Cook on a hot griddle, applying butter on both sides until golden brown spots appear.",
+        "Serve hot with yogurt or pickle."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r010",
+      "title": "Masala Omelette",
+      "description": "Indian-style spiced omelette loaded with onions, tomatoes, and chillies.",
+      "servings": 1,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": false,
+      "required": [
+        "egg",
+        "onion"
+      ],
+      "optional": [
+        "tomato",
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper",
+        "turmeric"
+      ],
+      "steps": [
+        "Beat eggs in a bowl with salt, pepper, and turmeric.",
+        "Add finely chopped onion, tomato, green chilli, and coriander to the egg mixture.",
+        "Heat oil in a non-stick pan, pour the egg mixture and spread evenly.",
+        "Cook on medium heat until the bottom sets, flip and cook the other side.",
+        "Serve hot with bread or toast."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r011",
+      "title": "Palak Paneer",
+      "description": "Creamy spinach gravy with soft paneer cubes \u2014 a North Indian classic.",
+      "servings": 3,
+      "time_minutes": 30,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "spinach",
+        "paneer",
+        "onion",
+        "garlic"
+      ],
+      "optional": [
+        "green_chilli",
+        "ginger"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "butter",
+        "cumin",
+        "garam_masala"
+      ],
+      "steps": [
+        "Blanch spinach in boiling water for 2 minutes, transfer to ice water, then blend into a smooth pur\u00e9e.",
+        "Heat oil and butter in a pan, add cumin seeds, then saut\u00e9 chopped onions until golden.",
+        "Add minced garlic, ginger, green chilli and cook for a minute.",
+        "Pour in the spinach pur\u00e9e, add salt and garam masala. Simmer for 5 minutes.",
+        "Add paneer cubes, cook for another 3-4 minutes. Serve hot with roti or naan."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r012",
+      "title": "Jeera Rice",
+      "description": "Fragrant cumin-tempered basmati rice \u2014 the perfect accompaniment to any curry.",
+      "servings": 3,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice"
+      ],
+      "optional": [
+        "lemon",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "cumin",
+        "water"
+      ],
+      "steps": [
+        "Wash and soak basmati rice for 20 minutes, then drain.",
+        "Heat butter in a pot, add cumin seeds and let them splutter.",
+        "Add the drained rice and saut\u00e9 for a minute.",
+        "Add water (1:1.5 ratio with rice), salt, and bring to a boil.",
+        "Cover and cook on low heat for 12-15 minutes. Fluff with a fork and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r013",
+      "title": "Onion Pakoda",
+      "description": "Crispy deep-fried onion fritters \u2014 a popular rainy-day snack.",
+      "servings": 4,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander",
+        "ginger"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "chilli_powder",
+        "turmeric"
+      ],
+      "steps": [
+        "Thinly slice onions and place in a bowl. Add salt, chilli powder, turmeric, and mix well.",
+        "Add gram flour (besan) gradually, mixing to form a thick batter \u2014 use minimal water.",
+        "Add green chillies and coriander to the batter.",
+        "Heat oil for deep frying. Drop spoonfuls of batter into hot oil.",
+        "Fry until golden and crispy. Drain on paper towels and serve with chutney."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r014",
+      "title": "Mushroom Masala",
+      "description": "Mushrooms cooked in a spiced onion-tomato gravy.",
+      "servings": 2,
+      "time_minutes": 25,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "mushroom",
+        "onion",
+        "tomato",
+        "ginger",
+        "garlic"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "garam_masala"
+      ],
+      "steps": [
+        "Clean and quarter the mushrooms. Finely chop onions and tomatoes.",
+        "Heat oil in a pan, saut\u00e9 onions until golden brown.",
+        "Add ginger-garlic paste and cook for a minute.",
+        "Add tomatoes, turmeric, chilli powder, salt and cook until oil separates.",
+        "Add mushrooms, mix well, cover and cook for 8-10 minutes.",
+        "Finish with garam masala and garnish with coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r015",
+      "title": "Aloo Gobi",
+      "description": "Dry-style potato and cauliflower stir-fry with turmeric and cumin.",
+      "servings": 3,
+      "time_minutes": 30,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "potato",
+        "onion",
+        "ginger"
+      ],
+      "optional": [
+        "tomato",
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "cumin",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Cut potatoes into cubes. Finely chop onion.",
+        "Heat oil in a pan, add cumin seeds, then onion. Saut\u00e9 until light golden.",
+        "Add grated ginger, green chilli, and cook for 30 seconds.",
+        "Add potato cubes, turmeric, chilli powder, salt. Mix well.",
+        "Cover and cook on low heat for 15-18 minutes, stirring occasionally, until potatoes are tender.",
+        "Garnish with coriander and serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r016",
+      "title": "Banana Fritters",
+      "description": "Sweet, crispy banana fritters \u2014 a popular South Indian teatime snack.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "banana"
+      ],
+      "optional": [],
+      "staples": [
+        "salt",
+        "oil",
+        "sugar"
+      ],
+      "steps": [
+        "Peel ripe bananas and slice into rounds or lengthwise halves.",
+        "Make a batter with gram flour, rice flour, sugar, a pinch of salt, and water.",
+        "Dip banana slices into the batter to coat evenly.",
+        "Deep fry in hot oil until golden brown and crispy.",
+        "Drain on paper towels and serve warm."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r017",
+      "title": "Ginger Garlic Dal",
+      "description": "Comforting lentil soup tempered with ginger, garlic, and cumin.",
+      "servings": 3,
+      "time_minutes": 30,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "ginger",
+        "garlic",
+        "tomato",
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "cumin",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Wash and pressure cook lentils (toor dal) with turmeric and water until soft.",
+        "Heat oil in a pan, add cumin seeds, then chopped onions. Saut\u00e9 until golden.",
+        "Add minced ginger and garlic, cook for a minute.",
+        "Add chopped tomatoes, chilli powder, salt, and cook until tomatoes soften.",
+        "Pour the cooked dal into the tempering, add water to adjust consistency, and simmer for 5 minutes.",
+        "Finish with a squeeze of lemon and fresh coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r018",
+      "title": "Paneer Butter Masala",
+      "description": "Rich and creamy paneer curry in a tomato-butter sauce.",
+      "servings": 3,
+      "time_minutes": 35,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "paneer",
+        "tomato",
+        "onion",
+        "ginger",
+        "garlic"
+      ],
+      "optional": [
+        "coriander",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "oil",
+        "chilli_powder",
+        "garam_masala",
+        "sugar"
+      ],
+      "steps": [
+        "Blend tomatoes, onion, ginger, and garlic into a smooth pur\u00e9e.",
+        "Heat butter and oil in a pan, pour in the pur\u00e9e and cook until it thickens and oil separates.",
+        "Add chilli powder, salt, sugar, and mix well.",
+        "Add paneer cubes and simmer in the gravy for 5-7 minutes.",
+        "Finish with garam masala, a knob of butter, and garnish with coriander.",
+        "Serve hot with naan or rice."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r019",
+      "title": "Cucumber Raita",
+      "description": "Cool and refreshing yogurt side dish with grated cucumber and mild spices.",
+      "servings": 4,
+      "time_minutes": 5,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "cucumber"
+      ],
+      "optional": [
+        "onion",
+        "coriander",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "cumin",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Peel and grate cucumber. Squeeze out excess water.",
+        "Mix yogurt in a bowl until smooth.",
+        "Add grated cucumber, roasted cumin powder, salt, and chilli powder.",
+        "Mix well, garnish with coriander.",
+        "Refrigerate for 10 minutes and serve chilled alongside biryani or pulao."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r020",
+      "title": "Carrot Halwa",
+      "description": "Rich and sweet carrot pudding slow-cooked with milk \u2014 a classic Indian dessert.",
+      "servings": 4,
+      "time_minutes": 45,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "carrot"
+      ],
+      "optional": [],
+      "staples": [
+        "sugar",
+        "butter"
+      ],
+      "steps": [
+        "Wash, peel, and finely grate the carrots.",
+        "Cook grated carrots in full-fat milk on medium heat, stirring frequently, until milk is absorbed (about 25 minutes).",
+        "Add sugar and butter, mix well, and continue cooking until the mixture thickens.",
+        "Add crushed cardamom and cook for another 5 minutes.",
+        "Garnish with chopped nuts and serve warm or chilled."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r021",
+      "title": "Stuffed Bell Pepper",
+      "description": "Bell peppers stuffed with a spiced potato-onion filling and baked.",
+      "servings": 2,
+      "time_minutes": 35,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "bell_pepper",
+        "potato",
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander",
+        "carrot"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "cumin",
+        "turmeric",
+        "garam_masala"
+      ],
+      "steps": [
+        "Cut tops off bell peppers and scoop out seeds. Blanch for 2 minutes.",
+        "Boil and mash potatoes. Saut\u00e9 finely chopped onions and carrots with cumin, turmeric, salt, and garam masala.",
+        "Mix the saut\u00e9ed vegetables with mashed potatoes and chopped coriander.",
+        "Stuff the mixture into the bell peppers.",
+        "Brush with oil and bake at 180\u00b0C for 15-20 minutes, or pan-cook covered until peppers soften.",
+        "Serve hot with chutney."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r022",
+      "title": "Lemon Rice",
+      "description": "Tangy South Indian tempered rice with lemon juice and peanuts.",
+      "servings": 3,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "lemon"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "mustard_seeds"
+      ],
+      "steps": [
+        "Cook rice and spread on a plate to cool.",
+        "Heat oil in a pan, add mustard seeds and let them splutter.",
+        "Add green chillies, turmeric, peanuts, and curry leaves. Saut\u00e9 for a minute.",
+        "Add the cooled rice, salt, and squeeze fresh lemon juice. Toss gently.",
+        "Garnish with coriander and serve at room temperature."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r023",
+      "title": "Egg Bhurji",
+      "description": "Indian-style spicy scrambled eggs with onions, tomatoes, and green chillies.",
+      "servings": 2,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": false,
+      "required": [
+        "egg",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Beat eggs lightly in a bowl.",
+        "Heat oil, saut\u00e9 finely chopped onions until soft.",
+        "Add chopped tomatoes, green chillies, turmeric, chilli powder, and salt. Cook until tomatoes soften.",
+        "Pour in the beaten eggs and stir continuously on medium heat until eggs are cooked through.",
+        "Garnish with coriander and serve hot with bread or pav."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r024",
+      "title": "Paneer Fried Rice",
+      "description": "Indo-Chinese fried rice with paneer cubes and colourful vegetables.",
+      "servings": 2,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "paneer",
+        "onion",
+        "bell_pepper"
+      ],
+      "optional": [
+        "carrot",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper"
+      ],
+      "steps": [
+        "Use pre-cooked and cooled rice. Cube paneer and dice vegetables.",
+        "Heat oil in a wok on high heat, lightly fry paneer cubes until golden. Set aside.",
+        "In the same wok, saut\u00e9 onions, bell pepper, and carrots for 2 minutes.",
+        "Add the rice, salt, pepper, and toss on high heat for 2-3 minutes.",
+        "Add back the paneer, mix well, and serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r025",
+      "title": "Brinjal Fry",
+      "description": "Crispy pan-fried brinjal slices coated with spiced gram flour.",
+      "servings": 2,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "brinjal"
+      ],
+      "optional": [
+        "onion",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Slice brinjal into rounds about 1 cm thick.",
+        "Make a dry coating with gram flour, chilli powder, turmeric, and salt.",
+        "Coat each brinjal slice with the spice mixture.",
+        "Pan-fry in oil on medium heat until both sides are golden and crispy.",
+        "Serve hot as a side dish with rice and dal."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r026",
+      "title": "Spinach Egg Scramble",
+      "description": "Nutritious eggs scrambled with fresh spinach and garlic.",
+      "servings": 1,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": false,
+      "required": [
+        "egg",
+        "spinach",
+        "garlic"
+      ],
+      "optional": [
+        "onion",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper"
+      ],
+      "steps": [
+        "Wash and roughly chop spinach leaves. Mince garlic.",
+        "Heat oil in a pan, add garlic and saut\u00e9 until fragrant.",
+        "Add spinach and cook until wilted, about 2 minutes.",
+        "Beat eggs with salt and pepper, pour over the spinach.",
+        "Stir gently until eggs are cooked through. Serve hot with toast."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r027",
+      "title": "Mushroom Pepper Fry",
+      "description": "Spicy stir-fried mushrooms with black pepper and curry leaves.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "mushroom",
+        "onion",
+        "garlic"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper",
+        "mustard_seeds"
+      ],
+      "steps": [
+        "Clean and slice mushrooms. Slice onions and mince garlic.",
+        "Heat oil, add mustard seeds and let them splutter.",
+        "Add sliced onions and garlic, saut\u00e9 until onions are soft.",
+        "Add mushrooms, crushed black pepper, salt, and stir-fry on high heat for 5-7 minutes.",
+        "Garnish with coriander and serve as a starter or side dish."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r028",
+      "title": "Ginger Lemon Tea Rice Bowl",
+      "description": "Light and aromatic rice bowl with ginger, lemon, and fresh coriander.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "ginger",
+        "lemon"
+      ],
+      "optional": [
+        "coriander",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "turmeric"
+      ],
+      "steps": [
+        "Cook rice and allow to cool slightly.",
+        "Heat oil, add mustard seeds. When they splutter, add finely minced ginger.",
+        "Add turmeric and saut\u00e9 for 30 seconds.",
+        "Add the cooked rice, salt, and toss gently.",
+        "Squeeze fresh lemon juice, garnish with coriander, and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r029",
+      "title": "Bread Upma",
+      "description": "Quick breakfast made with crumbled bread, vegetables, and tempering.",
+      "servings": 2,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "bread",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander",
+        "carrot"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "turmeric"
+      ],
+      "steps": [
+        "Tear bread slices into small pieces.",
+        "Heat oil, add mustard seeds. When they pop, add chopped onions and saut\u00e9.",
+        "Add chopped tomatoes, green chillies, turmeric, salt, and cook for 2 minutes.",
+        "Add the bread pieces, sprinkle a little water, and toss gently for 2-3 minutes.",
+        "Garnish with coriander and serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r030",
+      "title": "Spicy Potato Wedges",
+      "description": "Oven-baked or pan-fried spiced potato wedges \u2014 a perfect snack.",
+      "servings": 2,
+      "time_minutes": 30,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "potato"
+      ],
+      "optional": [
+        "lemon",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "chilli_powder",
+        "turmeric",
+        "garam_masala"
+      ],
+      "steps": [
+        "Wash potatoes and cut into wedges (skin on).",
+        "Toss with oil, chilli powder, turmeric, garam masala, and salt.",
+        "Arrange on a baking tray and bake at 200\u00b0C for 20-25 minutes, or pan-fry until crispy.",
+        "Squeeze lemon juice over the wedges.",
+        "Garnish with coriander and serve with ketchup or chutney."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r031",
+      "title": "Tomato Chutney",
+      "description": "Tangy South Indian tomato chutney \u2014 perfect with dosa or idli.",
+      "servings": 4,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "tomato",
+        "onion",
+        "garlic"
+      ],
+      "optional": [
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Heat a little oil, roast chopped tomatoes, onion, and garlic until soft.",
+        "Let it cool, then blend into a coarse paste.",
+        "Heat oil in a small pan, add mustard seeds. When they splutter, pour over the chutney.",
+        "Add salt, chilli powder, and mix well.",
+        "Serve at room temperature with dosa, idli, or bread."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r032",
+      "title": "Carrot Cucumber Salad",
+      "description": "Fresh and crunchy Indian-style salad with lemon dressing.",
+      "servings": 2,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "carrot",
+        "cucumber",
+        "onion"
+      ],
+      "optional": [
+        "coriander",
+        "lemon",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "pepper",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Peel and julienne carrots. Dice cucumber and thinly slice onion.",
+        "Combine all vegetables in a bowl.",
+        "Add salt, pepper, chilli powder, and squeeze fresh lemon juice.",
+        "Toss well, garnish with chopped coriander.",
+        "Serve immediately as a side dish."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r033",
+      "title": "Garlic Mushroom Toast",
+      "description": "Savory garlic mushrooms served on toasted bread \u2014 a quick snack.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "mushroom",
+        "garlic",
+        "bread"
+      ],
+      "optional": [
+        "coriander",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "pepper"
+      ],
+      "steps": [
+        "Clean and slice mushrooms. Mince garlic.",
+        "Heat butter in a pan, add garlic and saut\u00e9 until fragrant.",
+        "Add mushrooms, salt, pepper, and cook on high heat for 5-6 minutes until golden.",
+        "Toast bread slices until crispy.",
+        "Top the toast with garlic mushrooms, garnish with coriander, and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r034",
+      "title": "Brinjal Rice",
+      "description": "South Indian vangi bath \u2014 spiced brinjal mixed with rice.",
+      "servings": 3,
+      "time_minutes": 30,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "brinjal",
+        "onion"
+      ],
+      "optional": [
+        "coriander",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "turmeric",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Cook rice and set aside to cool. Dice brinjal into small cubes.",
+        "Heat oil, add mustard seeds. When they splutter, add chopped onions and saut\u00e9.",
+        "Add brinjal cubes, turmeric, chilli powder, salt, and cook covered for 10 minutes.",
+        "Add the cooked rice to the brinjal mixture and toss gently until well combined.",
+        "Garnish with coriander and serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r035",
+      "title": "Banana Lassi",
+      "description": "Creamy blended yogurt drink with ripe banana \u2014 sweet and refreshing.",
+      "servings": 2,
+      "time_minutes": 5,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "banana"
+      ],
+      "optional": [],
+      "staples": [
+        "sugar"
+      ],
+      "steps": [
+        "Peel and chop ripe bananas into chunks.",
+        "Add banana, yogurt, sugar, and a pinch of cardamom to a blender.",
+        "Blend until smooth and frothy.",
+        "Pour into glasses, garnish with a sprinkle of cardamom.",
+        "Serve immediately chilled."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r036",
+      "title": "Okra Rice",
+      "description": "Flavourful one-pot rice with crispy okra and South Indian spices.",
+      "servings": 3,
+      "time_minutes": 30,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "okra",
+        "onion"
+      ],
+      "optional": [
+        "tomato",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "turmeric",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Wash and soak rice. Cut okra into small rounds and pat dry.",
+        "Heat oil, fry okra pieces until crispy. Remove and set aside.",
+        "In the same oil, add mustard seeds, then onions. Saut\u00e9 until golden.",
+        "Add tomatoes, turmeric, chilli powder, salt, and cook for 2 minutes.",
+        "Add drained rice and water. Cook covered until rice is done.",
+        "Mix in the crispy okra, garnish and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r037",
+      "title": "Masala Bread Toast",
+      "description": "Spiced bread slices pan-fried with masala coating \u2014 a quick breakfast.",
+      "servings": 2,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "bread",
+        "onion"
+      ],
+      "optional": [
+        "tomato",
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "chilli_powder",
+        "turmeric"
+      ],
+      "steps": [
+        "Make a paste with gram flour, water, chopped onion, chilli powder, turmeric, and salt.",
+        "Dip bread slices into the batter, coating both sides.",
+        "Heat oil on a flat pan or tawa.",
+        "Pan-fry the coated bread on medium heat until both sides are crispy and golden.",
+        "Serve hot with ketchup or chutney."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r038",
+      "title": "Spinach Rice",
+      "description": "Healthy green rice made with blanched spinach pur\u00e9e and aromatic spices.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "spinach",
+        "garlic"
+      ],
+      "optional": [
+        "green_chilli",
+        "onion",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "cumin",
+        "butter"
+      ],
+      "steps": [
+        "Blanch spinach, cool in ice water, and blend into a pur\u00e9e.",
+        "Cook rice and set aside.",
+        "Heat oil and butter, add cumin seeds and minced garlic. Saut\u00e9 briefly.",
+        "Add the spinach pur\u00e9e, salt, and cook for 2-3 minutes.",
+        "Mix in the cooked rice until evenly green. Serve hot with raita."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r039",
+      "title": "Paneer Sandwich",
+      "description": "Grilled sandwich with spiced paneer filling \u2014 a hearty snack.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "bread",
+        "paneer",
+        "onion"
+      ],
+      "optional": [
+        "bell_pepper",
+        "coriander",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Crumble paneer and mix with finely chopped onion, bell pepper, coriander, chilli powder, and salt.",
+        "Spread butter on bread slices.",
+        "Layer the paneer mixture generously between two bread slices.",
+        "Grill on a sandwich press or toast on a tawa with butter until golden brown on both sides.",
+        "Cut diagonally and serve hot with ketchup."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r040",
+      "title": "Spicy Carrot Stir-Fry",
+      "description": "South Indian-style carrot poriyal \u2014 a quick and healthy side dish.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "carrot",
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "turmeric"
+      ],
+      "steps": [
+        "Peel and finely chop or grate carrots. Chop onion finely.",
+        "Heat oil, add mustard seeds. When they splutter, add onion and saut\u00e9.",
+        "Add carrots, turmeric, salt, and mix well.",
+        "Cover and cook on low heat for 5-7 minutes, stirring occasionally.",
+        "Garnish with coriander and serve as a side dish with rice and sambar."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r041",
+      "title": "Egg Bread Toast",
+      "description": "Indian-style French toast \u2014 savoury egg-dipped bread fried until golden.",
+      "servings": 2,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": false,
+      "required": [
+        "egg",
+        "bread"
+      ],
+      "optional": [
+        "onion",
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper"
+      ],
+      "steps": [
+        "Beat eggs with salt, pepper, and finely chopped onion and green chilli if using.",
+        "Dip bread slices into the egg mixture, coating both sides.",
+        "Heat oil on a flat pan.",
+        "Pan-fry the egg-coated bread on medium heat until both sides are golden.",
+        "Serve hot with ketchup or chutney."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r042",
+      "title": "Cucumber Onion Salsa",
+      "description": "Fresh Indian-style kachumber salad with cucumber, onion, and lemon.",
+      "servings": 2,
+      "time_minutes": 5,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "cucumber",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Finely dice cucumber, onion, and tomato into equal-sized pieces.",
+        "Combine in a bowl, add salt and chilli powder.",
+        "Squeeze fresh lemon juice and add chopped green chillies if desired.",
+        "Toss well, garnish with coriander.",
+        "Serve fresh as a side with any meal."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r043",
+      "title": "Mushroom Spinach Saut\u00e9",
+      "description": "Quick saut\u00e9ed mushrooms and spinach with garlic \u2014 a healthy side dish.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "mushroom",
+        "spinach",
+        "garlic"
+      ],
+      "optional": [
+        "onion",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper",
+        "butter"
+      ],
+      "steps": [
+        "Clean and slice mushrooms. Wash and chop spinach. Mince garlic.",
+        "Heat oil and butter, add garlic and saut\u00e9 until fragrant.",
+        "Add mushrooms and cook on high heat for 4-5 minutes.",
+        "Add spinach, salt, pepper, and cook for another 2 minutes until spinach wilts.",
+        "Serve hot as a side dish or over toast."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r044",
+      "title": "Banana Paneer Smoothie Bowl",
+      "description": "Thick and creamy smoothie bowl blended with banana and crumbled paneer for protein.",
+      "servings": 1,
+      "time_minutes": 5,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "banana",
+        "paneer"
+      ],
+      "optional": [],
+      "staples": [
+        "sugar"
+      ],
+      "steps": [
+        "Peel and chop ripe banana. Crumble fresh paneer.",
+        "Blend banana, paneer, yogurt, and a little sugar until thick and smooth.",
+        "Pour into a bowl.",
+        "Top with nuts, seeds, and sliced fruit if desired.",
+        "Serve immediately."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r045",
+      "title": "Ginger Garlic Brinjal Curry",
+      "description": "Stuffed baby brinjals simmered in a spiced ginger-garlic-peanut gravy.",
+      "servings": 3,
+      "time_minutes": 35,
+      "difficulty": "hard",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "brinjal",
+        "ginger",
+        "garlic",
+        "onion"
+      ],
+      "optional": [
+        "coriander",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "mustard_seeds",
+        "cumin"
+      ],
+      "steps": [
+        "Slit baby brinjals lengthwise, keeping the stem intact.",
+        "Dry roast peanuts, sesame seeds, cumin, and blend into a coarse powder with chilli powder and turmeric.",
+        "Stuff this masala mixture into the brinjal slits.",
+        "Heat oil, add mustard seeds, then saut\u00e9 chopped onions with ginger-garlic paste.",
+        "Add the stuffed brinjals, remaining masala, water, and salt. Cover and cook on low heat for 20 minutes.",
+        "Garnish with coriander and serve with hot rice."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r046",
+      "title": "Okra Egg Stir-Fry",
+      "description": "Crispy okra tossed with scrambled eggs \u2014 a protein-rich quick meal.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": false,
+      "required": [
+        "okra",
+        "egg",
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "pepper"
+      ],
+      "steps": [
+        "Wash okra, pat completely dry, and cut into thin rounds.",
+        "Heat oil in a pan and fry okra on medium-high heat until crispy, about 7-8 minutes. Remove and set aside.",
+        "In the same pan, saut\u00e9 chopped onions until soft.",
+        "Beat eggs with salt, pepper, and turmeric. Pour over onions and scramble.",
+        "Add the crispy okra back, toss gently, garnish with coriander, and serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r047",
+      "title": "Stuffed Okra",
+      "description": "Whole okra stuffed with a spiced gram flour-peanut masala and pan-fried.",
+      "servings": 3,
+      "time_minutes": 30,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "okra",
+        "onion",
+        "garlic"
+      ],
+      "optional": [
+        "coriander",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "cumin",
+        "garam_masala"
+      ],
+      "steps": [
+        "Wash okra, pat dry, and slit lengthwise without cutting through.",
+        "Mix gram flour, peanut powder, chilli powder, turmeric, cumin, garam masala, and salt for the stuffing.",
+        "Stuff the masala generously into each okra slit.",
+        "Heat oil, add sliced onions and minced garlic. Saut\u00e9 until golden.",
+        "Place stuffed okra in the pan, cover, and cook on low heat for 15-18 minutes, turning gently halfway.",
+        "Squeeze lemon, garnish with coriander, and serve with roti."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r048",
+      "title": "Gobi Matar Masala",
+      "description": "Cauliflower florets and green peas simmered in a spiced onion-tomato gravy.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "cauliflower",
+        "peas",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "ginger",
+        "garlic",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "garam_masala",
+        "cumin"
+      ],
+      "steps": [
+        "Cut cauliflower into bite-sized florets and rinse well.",
+        "Heat oil, splutter cumin seeds, and saute chopped onions with ginger-garlic until golden.",
+        "Add chopped tomatoes, turmeric, chilli powder, and salt; cook until soft.",
+        "Add cauliflower florets and green peas with a splash of water. Cover and cook 12 minutes until tender.",
+        "Sprinkle garam masala and fresh coriander before serving."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r049",
+      "title": "Matar Paneer",
+      "description": "Classic North Indian curry of soft paneer cubes and sweet green peas.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "paneer",
+        "peas",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "ginger",
+        "garlic",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "garam_masala"
+      ],
+      "steps": [
+        "Saute onions, ginger, garlic, and tomatoes until soft, then blend into a smooth puree.",
+        "Heat oil in a pan and cook the puree with turmeric, chilli powder, and salt for 5 minutes.",
+        "Add green peas and half a cup of water; simmer for 6 minutes.",
+        "Fold in paneer cubes and garam masala, simmer 3 minutes, and garnish with coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r050",
+      "title": "Patta Gobi Matar (Cabbage Pea Stir-Fry)",
+      "description": "Light, comforting everyday stir-fry of shredded cabbage and green peas.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "cabbage",
+        "peas",
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "carrot",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "cumin",
+        "mustard_seeds"
+      ],
+      "steps": [
+        "Finely shred cabbage and slice the onion.",
+        "Heat oil, pop mustard and cumin seeds, and saute onions and green chillies.",
+        "Add cabbage, green peas, turmeric, and salt. Stir-fry uncovered for 8-10 minutes until crisp-tender.",
+        "Garnish with chopped coriander and serve with chapati."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r051",
+      "title": "Broccoli Garlic Stir-Fry",
+      "description": "Crisp broccoli florets tossed with toasted garlic, bell pepper, and black pepper.",
+      "servings": 2,
+      "time_minutes": 12,
+      "difficulty": "easy",
+      "cuisine": "Indo-Asian",
+      "vegetarian": true,
+      "required": [
+        "broccoli",
+        "garlic"
+      ],
+      "optional": [
+        "bell_pepper",
+        "lemon",
+        "onion"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper"
+      ],
+      "steps": [
+        "Cut broccoli into small florets and slice garlic thinly.",
+        "Heat oil in a wok on high heat, add garlic and saute 30 seconds until fragrant.",
+        "Toss in broccoli (and sliced bell pepper if using) with salt and pepper.",
+        "Stir-fry 4-5 minutes until bright green and crisp-tender; finish with a squeeze of lemon."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r052",
+      "title": "Broccoli Mushroom Toss",
+      "description": "Savory pan-seared broccoli and mushrooms with ginger-garlic seasoning.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Fusion",
+      "vegetarian": true,
+      "required": [
+        "broccoli",
+        "mushroom",
+        "garlic"
+      ],
+      "optional": [
+        "onion",
+        "ginger"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "pepper"
+      ],
+      "steps": [
+        "Slice mushrooms and cut broccoli into small florets.",
+        "Melt butter in a skillet, add minced garlic and ginger.",
+        "Sear mushrooms until browned, then add broccoli, salt, and pepper.",
+        "Cook 4-5 minutes until tender and serve warm."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r053",
+      "title": "Sweet Corn & Spinach Pulao",
+      "description": "Fragrant one-pot rice cooked with sweet corn kernels and fresh spinach.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "corn",
+        "spinach"
+      ],
+      "optional": [
+        "onion",
+        "garlic",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "cumin",
+        "garam_masala"
+      ],
+      "steps": [
+        "Rinse rice and soak for 15 minutes.",
+        "Heat oil, splutter cumin, and saute chopped onions and garlic.",
+        "Stir in chopped spinach and corn kernels for 2 minutes.",
+        "Add drained rice, salt, garam masala, and 2 cups water. Cover and simmer 15 minutes."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r054",
+      "title": "Masala Sweet Corn Chaat",
+      "description": "Zesty street-style spiced corn tossed with onion, tomato, and lemon.",
+      "servings": 2,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "corn",
+        "onion",
+        "tomato",
+        "lemon"
+      ],
+      "optional": [
+        "coriander",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Boil or steam corn kernels until tender and drain.",
+        "Toss hot corn with butter, finely diced onion, tomato, green chilli, chilli powder, and salt.",
+        "Squeeze fresh lemon juice, garnish with coriander, and serve immediately."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r055",
+      "title": "Beetroot Coconut Poriyal",
+      "description": "South Indian stir-fry of grated beetroot tempered with mustard and fresh coconut.",
+      "servings": 2,
+      "time_minutes": 18,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "beetroot",
+        "coconut"
+      ],
+      "optional": [
+        "onion",
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "turmeric"
+      ],
+      "steps": [
+        "Peel and finely grate or dice the beetroot.",
+        "Heat oil, pop mustard seeds, and saute onions and slit green chillies.",
+        "Add beetroot, turmeric, salt, and a splash of water. Cover and cook 8-10 minutes.",
+        "Fold in grated coconut, toss for 2 minutes, and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r056",
+      "title": "Roasted Beetroot & Carrot Salad",
+      "description": "Earthy roasted beetroot and sweet carrot salad with lemon dressing.",
+      "servings": 2,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "beetroot",
+        "carrot",
+        "lemon"
+      ],
+      "optional": [
+        "coriander",
+        "cucumber"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper"
+      ],
+      "steps": [
+        "Dice beetroot and carrots into bite-sized cubes and toss with oil, salt, and pepper.",
+        "Roast or pan-sear until tender and lightly caramelized.",
+        "Cool slightly, drizzle with lemon juice, and top with chopped coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r057",
+      "title": "Mooli (Radish) Stir-Fry",
+      "description": "Quick spiced radish and onion sabzi flavored with turmeric and green chilli.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "radish",
+        "onion"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "cumin"
+      ],
+      "steps": [
+        "Peel and slice radishes into thin half-moons.",
+        "Heat oil, splutter cumin, and saute onions and green chillies.",
+        "Add radish slices, turmeric, and salt. Cook covered 8-10 minutes until tender.",
+        "Finish with lemon juice and fresh coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r058",
+      "title": "Fresh Radish Cucumber Kachumber",
+      "description": "Crunchy Indian-style salad of radish, cucumber, tomato, and lemon.",
+      "servings": 2,
+      "time_minutes": 8,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "radish",
+        "cucumber",
+        "lemon"
+      ],
+      "optional": [
+        "tomato",
+        "onion",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "pepper"
+      ],
+      "steps": [
+        "Finely dice radish, cucumber, tomato, and onion.",
+        "Toss together in a bowl with salt, black pepper, and fresh lemon juice.",
+        "Garnish with chopped coriander and serve chilled."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r059",
+      "title": "Kaddu Ki Sabzi (Spiced Pumpkin)",
+      "description": "Sweet and tangy North Indian pumpkin curry tempered with spices.",
+      "servings": 3,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "pumpkin",
+        "lemon"
+      ],
+      "optional": [
+        "green_chilli",
+        "ginger",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "cumin",
+        "sugar"
+      ],
+      "steps": [
+        "Peel and cube pumpkin into 1-inch pieces.",
+        "Heat oil, crackle cumin seeds, and saute ginger and green chilli.",
+        "Add pumpkin cubes, turmeric, chilli powder, salt, and a pinch of sugar.",
+        "Cover and cook 12-15 minutes until soft; mash lightly, squeeze lemon juice, and garnish with coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r060",
+      "title": "Creamy Spiced Pumpkin Soup",
+      "description": "Velvety roasted pumpkin soup warmed with ginger, garlic, and onion.",
+      "servings": 2,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "pumpkin",
+        "onion",
+        "garlic"
+      ],
+      "optional": [
+        "ginger",
+        "carrot",
+        "bread"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "pepper",
+        "water"
+      ],
+      "steps": [
+        "Saute chopped onion, garlic, and ginger in butter until fragrant.",
+        "Add cubed pumpkin, salt, pepper, and 2 cups water. Simmer 15 minutes until soft.",
+        "Blend until velvety smooth and serve hot with toasted bread."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r061",
+      "title": "Karela Onion Fry (Crispy Bitter Gourd)",
+      "description": "Thinly sliced bitter gourd pan-fried with caramelized onions and spices.",
+      "servings": 2,
+      "time_minutes": 22,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "bitter_gourd",
+        "onion"
+      ],
+      "optional": [
+        "garlic",
+        "lemon",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "cumin"
+      ],
+      "steps": [
+        "Slice bitter gourd into thin rings, rub with salt, rest 10 minutes, and squeeze out excess bitterness.",
+        "Heat oil in a wide pan and saute bitter gourd rings on medium heat until crisp and golden.",
+        "Add sliced onions, turmeric, chilli powder, and cumin; cook 8 minutes until onions caramelize.",
+        "Finish with a squeeze of lemon juice and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r062",
+      "title": "Bharwa Karela Masala",
+      "description": "Pan-seared bitter gourd tossed with tangy onion-tomato masala.",
+      "servings": 2,
+      "time_minutes": 25,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "bitter_gourd",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "ginger",
+        "garlic",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "garam_masala"
+      ],
+      "steps": [
+        "Cut bitter gourd into thick rounds and pan-fry in oil until lightly browned.",
+        "In the same pan, saute onions, ginger, garlic, and tomatoes with turmeric and garam masala.",
+        "Return bitter gourd to the pan, cover, and simmer 8 minutes until tender."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r063",
+      "title": "Lauki Chana Dal (Bottle Gourd Lentil Curry)",
+      "description": "Comforting Indian home-style curry of tender bottle gourd simmered with lentils.",
+      "servings": 3,
+      "time_minutes": 28,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "bottle_gourd",
+        "lentils",
+        "tomato"
+      ],
+      "optional": [
+        "onion",
+        "ginger",
+        "garlic",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "cumin",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Peel and cube bottle gourd; rinse and soak lentils for 15 minutes.",
+        "Heat oil, crackle cumin, and saute onions, ginger, garlic, and tomatoes with spices.",
+        "Add lentils, bottle gourd cubes, salt, and 2.5 cups water.",
+        "Simmer covered (or pressure cook) until both lentils and bottle gourd are soft; garnish with coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r064",
+      "title": "Lauki Tomato Sabzi",
+      "description": "Light, digestive-friendly bottle gourd cooked in a mild tomato-cumin gravy.",
+      "servings": 2,
+      "time_minutes": 18,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "bottle_gourd",
+        "tomato"
+      ],
+      "optional": [
+        "green_chilli",
+        "ginger",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "cumin"
+      ],
+      "steps": [
+        "Peel and dice bottle gourd into even cubes.",
+        "Heat oil, pop cumin seeds, and saute ginger, green chilli, and chopped tomatoes.",
+        "Add bottle gourd, turmeric, salt, and a splash of water. Cover and cook 12 minutes until tender.",
+        "Garnish with fresh coriander and serve with roti or rice."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r065",
+      "title": "Shakarkandi Chaat (Spiced Sweet Potato)",
+      "description": "Roasted sweet potato cubes tossed with lemon juice, chilli, and fresh herbs.",
+      "servings": 2,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "sweet_potato",
+        "lemon"
+      ],
+      "optional": [
+        "coriander",
+        "green_chilli",
+        "onion"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "chilli_powder",
+        "cumin"
+      ],
+      "steps": [
+        "Cube sweet potatoes and pan-roast in a little oil until golden and tender.",
+        "Transfer to a bowl and toss with cumin, chilli powder, salt, and lemon juice.",
+        "Top with chopped onion and coriander and serve warm."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r066",
+      "title": "Sweet Potato & Spinach Curry",
+      "description": "Nourishing curry of caramelized sweet potato cubes and wilted spinach.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "sweet_potato",
+        "spinach",
+        "onion"
+      ],
+      "optional": [
+        "tomato",
+        "garlic",
+        "ginger",
+        "coconut"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "garam_masala"
+      ],
+      "steps": [
+        "Saute chopped onions, ginger, and garlic in oil until golden.",
+        "Add diced sweet potatoes, turmeric, garam masala, salt, and half cup water; simmer 12 minutes.",
+        "Fold in chopped spinach and stir until wilted. Serve hot with rice."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r067",
+      "title": "Fresh Coconut Chutney",
+      "description": "Classic South Indian creamy chutney of coconut, green chilli, and ginger.",
+      "servings": 4,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "coconut",
+        "green_chilli"
+      ],
+      "optional": [
+        "ginger",
+        "coriander",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "water"
+      ],
+      "steps": [
+        "Blend grated fresh coconut, green chillies, ginger, salt, and a splash of water until smooth.",
+        "Heat a teaspoon of oil in a small pan and splutter mustard seeds.",
+        "Pour the tempering over the chutney and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r068",
+      "title": "Coconut Rice",
+      "description": "Fragrant South Indian rice tempered with mustard seeds and fresh grated coconut.",
+      "servings": 2,
+      "time_minutes": 18,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "coconut"
+      ],
+      "optional": [
+        "green_chilli",
+        "ginger",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds"
+      ],
+      "steps": [
+        "Cook rice and let it cool slightly so grains stay separate.",
+        "Heat oil, splutter mustard seeds, and saute slit green chillies and minced ginger.",
+        "Add grated coconut and roast gently for 2 minutes until aromatic.",
+        "Toss in cooked rice and salt, mix well, and garnish with coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r069",
+      "title": "Warm Apple Cinnamon Oats",
+      "description": "Wholesome breakfast porridge of rolled oats cooked with sweet diced apples.",
+      "servings": 1,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "oats",
+        "apple"
+      ],
+      "optional": [
+        "banana"
+      ],
+      "staples": [
+        "water",
+        "sugar",
+        "salt",
+        "butter"
+      ],
+      "steps": [
+        "Dice apple into small cubes.",
+        "Simmer oats with water and a pinch of salt for 4 minutes until creamy.",
+        "Stir in diced apple, sugar, and a small pat of butter; cook 2 minutes more and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r070",
+      "title": "Crunchy Apple Cucumber Salad",
+      "description": "Refreshing sweet-and-crisp salad with lemon dressing.",
+      "servings": 2,
+      "time_minutes": 8,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "apple",
+        "cucumber",
+        "lemon"
+      ],
+      "optional": [
+        "carrot",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "pepper"
+      ],
+      "steps": [
+        "Core and dice crisp apples and slice cucumbers thinly.",
+        "Toss in a bowl with fresh lemon juice, salt, and cracked black pepper.",
+        "Garnish with coriander if desired and serve fresh."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r071",
+      "title": "Mango Banana Oat Bowl",
+      "description": "Naturally sweet tropical breakfast bowl with ripe mango, banana, and oats.",
+      "servings": 1,
+      "time_minutes": 8,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "mango",
+        "banana",
+        "oats"
+      ],
+      "optional": [
+        "coconut"
+      ],
+      "staples": [
+        "water",
+        "salt"
+      ],
+      "steps": [
+        "Cook oats in water until soft, or soak overnight.",
+        "Mash half the banana into the oats for natural sweetness.",
+        "Top with sliced mango, remaining banana, and toasted coconut."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r072",
+      "title": "Raw Mango Onion Chutney",
+      "description": "Tangy, spicy Indian summer chutney of mango, onion, and green chilli.",
+      "servings": 3,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "mango",
+        "onion",
+        "green_chilli"
+      ],
+      "optional": [
+        "coriander",
+        "garlic"
+      ],
+      "staples": [
+        "salt",
+        "sugar",
+        "cumin"
+      ],
+      "steps": [
+        "Peel and chop mango and onion coarsely.",
+        "Blend mango, onion, green chilli, cumin, salt, and a pinch of sugar into a coarse chutney.",
+        "Serve alongside parathas, rice, or snacks."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r073",
+      "title": "Smashed Avocado Egg Toast",
+      "description": "Creamy spiced avocado spread over crisp toast topped with a fried or scrambled egg.",
+      "servings": 1,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": false,
+      "required": [
+        "avocado",
+        "bread",
+        "egg"
+      ],
+      "optional": [
+        "tomato",
+        "lemon",
+        "onion",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "pepper",
+        "butter"
+      ],
+      "steps": [
+        "Toast slices of bread until golden.",
+        "Mash ripe avocado with salt, pepper, and a squeeze of lemon.",
+        "Fry or scramble the egg in butter.",
+        "Spread avocado on toast, top with egg and diced tomato, and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r074",
+      "title": "Avocado Kachumber Bowl",
+      "description": "Creamy avocado tossed with crisp cucumber, tomato, onion, and lemon.",
+      "servings": 2,
+      "time_minutes": 8,
+      "difficulty": "easy",
+      "cuisine": "Fusion",
+      "vegetarian": true,
+      "required": [
+        "avocado",
+        "tomato",
+        "onion",
+        "lemon"
+      ],
+      "optional": [
+        "cucumber",
+        "coriander",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "pepper"
+      ],
+      "steps": [
+        "Dice ripe avocado, tomato, cucumber, and onion.",
+        "Gently fold together with fresh lemon juice, salt, pepper, and chopped coriander.",
+        "Serve immediately as a fresh side or light meal."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r075",
+      "title": "Chana Masala (Spiced Chickpea Curry)",
+      "description": "Hearty Punjabi chickpea curry simmered in onion, tomato, ginger, and garlic.",
+      "servings": 3,
+      "time_minutes": 28,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "chickpeas",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "ginger",
+        "garlic",
+        "green_chilli",
+        "coriander",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "garam_masala",
+        "cumin"
+      ],
+      "steps": [
+        "Heat oil, crackle cumin, and saute chopped onions, ginger, and garlic until deep golden.",
+        "Add chopped tomatoes, turmeric, chilli powder, and salt; cook until oil separates.",
+        "Add cooked or canned chickpeas with 1 cup water and simmer 12 minutes, mashing a few to thicken.",
+        "Finish with garam masala, lemon juice, and fresh coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r076",
+      "title": "Crispy Chickpea & Spinach Chaat",
+      "description": "Pan-roasted chickpeas tossed with spinach, onion, tomato, and zesty lemon.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "chickpeas",
+        "spinach",
+        "lemon"
+      ],
+      "optional": [
+        "onion",
+        "tomato",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "cumin",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Pan-roast drained chickpeas in oil with cumin, chilli powder, and salt until crisp.",
+        "Toss in chopped spinach until just wilted.",
+        "Top with diced onion, tomato, fresh coriander, and lemon juice."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r077",
+      "title": "Classic Dal Tadka",
+      "description": "Creamy yellow lentils finished with a sizzling garlic-onion-tomato tempering.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "lentils",
+        "onion",
+        "tomato",
+        "garlic"
+      ],
+      "optional": [
+        "ginger",
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "butter",
+        "turmeric",
+        "cumin",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Rinse lentils and boil with turmeric, salt, and water until soft and creamy.",
+        "In a small pan, heat oil or butter, crackle cumin, and fry sliced garlic and onions.",
+        "Add green chilli, tomatoes, and chilli powder; cook until soft.",
+        "Pour the sizzling tadka over the cooked dal and garnish with coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r078",
+      "title": "Palak Dal (Spinach Lentils)",
+      "description": "Wholesome lentils cooked with chopped spinach and garlic tempering.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "lentils",
+        "spinach",
+        "garlic"
+      ],
+      "optional": [
+        "onion",
+        "tomato",
+        "green_chilli",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "cumin"
+      ],
+      "steps": [
+        "Simmer lentils with turmeric, salt, and water until tender.",
+        "Stir in finely chopped spinach and cook 4 minutes until wilted.",
+        "Heat oil, pop cumin seeds, brown minced garlic, and pour over the dal. Serve with rice."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r079",
+      "title": "Desi Masala Pasta",
+      "description": "Indian-style spiced pasta tossed in an aromatic onion-tomato-bell pepper sauce.",
+      "servings": 2,
+      "time_minutes": 22,
+      "difficulty": "easy",
+      "cuisine": "Indo-Italian",
+      "vegetarian": true,
+      "required": [
+        "pasta",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "bell_pepper",
+        "garlic",
+        "corn",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "butter",
+        "chilli_powder",
+        "garam_masala"
+      ],
+      "steps": [
+        "Boil pasta in salted water until al dente, then drain, reserving a splash of pasta water.",
+        "Saute chopped onions, garlic, and diced bell pepper in butter/oil.",
+        "Add chopped tomatoes, chilli powder, garam masala, and salt; cook into a thick sauce.",
+        "Toss in boiled pasta with a splash of pasta water and garnish with coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r080",
+      "title": "Garlic Mushroom & Broccoli Pasta",
+      "description": "Quick weeknight pasta tossed with seared mushrooms, broccoli, and garlic.",
+      "servings": 2,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "pasta",
+        "mushroom",
+        "garlic"
+      ],
+      "optional": [
+        "broccoli",
+        "spinach",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "pepper"
+      ],
+      "steps": [
+        "Boil pasta in salted water (adding broccoli florets in the last 3 minutes if using).",
+        "Melt butter in a skillet and sear sliced mushrooms with minced garlic until golden.",
+        "Toss drained pasta into the skillet with pepper and a splash of pasta water. Serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r081",
+      "title": "Home-Style Indian Chicken Curry",
+      "description": "Tender chicken pieces simmered in a fragrant onion-tomato-ginger-garlic gravy.",
+      "servings": 4,
+      "time_minutes": 35,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": false,
+      "required": [
+        "chicken",
+        "onion",
+        "tomato",
+        "ginger",
+        "garlic"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander",
+        "potato"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "garam_masala"
+      ],
+      "steps": [
+        "Heat oil and saute sliced onions until deep golden brown.",
+        "Add ginger-garlic paste and green chillies, cook 2 minutes.",
+        "Add chopped tomatoes, turmeric, chilli powder, and salt; cook until soft.",
+        "Add chicken pieces and sear 5 minutes, then add 1 cup water. Cover and simmer 18-20 minutes.",
+        "Sprinkle garam masala and fresh coriander before serving."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r082",
+      "title": "Pepper Garlic Chicken Stir-Fry",
+      "description": "Quick high-protein stir-fry of chicken strips with bell peppers and garlic.",
+      "servings": 2,
+      "time_minutes": 18,
+      "difficulty": "easy",
+      "cuisine": "Indo-Asian",
+      "vegetarian": false,
+      "required": [
+        "chicken",
+        "bell_pepper",
+        "garlic"
+      ],
+      "optional": [
+        "onion",
+        "green_chilli",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper"
+      ],
+      "steps": [
+        "Cut chicken into bite-sized strips and toss with salt and black pepper.",
+        "Sear chicken in hot oil until browned and cooked through.",
+        "Add minced garlic, sliced bell peppers, and onions; stir-fry 3-4 minutes until crisp-tender.",
+        "Finish with a squeeze of lemon juice and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r083",
+      "title": "One-Pot Chicken Rice Pulao",
+      "description": "Aromatic spiced rice cooked together with tender chicken and caramelized onions.",
+      "servings": 3,
+      "time_minutes": 35,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": false,
+      "required": [
+        "chicken",
+        "rice",
+        "onion"
+      ],
+      "optional": [
+        "tomato",
+        "ginger",
+        "garlic",
+        "peas",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "garam_masala",
+        "cumin"
+      ],
+      "steps": [
+        "Wash and soak rice for 20 minutes.",
+        "Heat oil, crackle cumin, and saute onions, ginger, and garlic until golden.",
+        "Add chicken pieces, turmeric, garam masala, and salt; cook 6 minutes.",
+        "Add drained rice and 2 cups water. Bring to a boil, then cover and simmer 15 minutes."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r084",
+      "title": "Vegetable Oats Upma",
+      "description": "Savory South Indian-style roasted oats cooked with carrots, peas, and onion.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "oats",
+        "onion",
+        "carrot"
+      ],
+      "optional": [
+        "peas",
+        "green_chilli",
+        "coriander",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "turmeric",
+        "water"
+      ],
+      "steps": [
+        "Dry-roast rolled oats in a pan for 3 minutes until nutty and set aside.",
+        "Heat oil, pop mustard seeds, and saute onions, green chilli, diced carrots, and peas.",
+        "Add 1.5 cups water, turmeric, and salt; bring to a boil.",
+        "Stir in roasted oats, cook 3 minutes until absorbed, finish with lemon and coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r085",
+      "title": "Aloo Gobi Matar",
+      "description": "Classic homestyle dry curry of potatoes, cauliflower, and green peas.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "potato",
+        "cauliflower",
+        "peas"
+      ],
+      "optional": [
+        "onion",
+        "tomato",
+        "ginger",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "chilli_powder",
+        "cumin",
+        "garam_masala"
+      ],
+      "steps": [
+        "Cut potatoes and cauliflower into even florets.",
+        "Heat oil, splutter cumin, and saute onions and ginger.",
+        "Add potatoes, cauliflower, peas, turmeric, chilli powder, and salt.",
+        "Cover and cook on low heat for 15 minutes, stirring gently, until tender; finish with garam masala and coriander."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r086",
+      "title": "Cabbage Carrot Coleslaw",
+      "description": "Crisp shredded cabbage and carrot tossed in a bright lemon dressing.",
+      "servings": 2,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "cabbage",
+        "carrot",
+        "lemon"
+      ],
+      "optional": [
+        "apple",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "pepper",
+        "sugar"
+      ],
+      "steps": [
+        "Finely shred cabbage and grate carrots.",
+        "Whisk lemon juice, salt, black pepper, and a pinch of sugar.",
+        "Toss vegetables with the dressing and chill 5 minutes before serving."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r087",
+      "title": "Vegetable Cabbage Soup",
+      "description": "Light, hearty vegetable broth packed with cabbage, carrots, tomato, and garlic.",
+      "servings": 3,
+      "time_minutes": 22,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "cabbage",
+        "carrot",
+        "tomato"
+      ],
+      "optional": [
+        "onion",
+        "garlic",
+        "broccoli",
+        "spinach"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper",
+        "water"
+      ],
+      "steps": [
+        "Saute chopped onions and garlic in a pot for 2 minutes.",
+        "Add chopped cabbage, sliced carrots, diced tomatoes, salt, pepper, and 3.5 cups water.",
+        "Simmer 15 minutes until vegetables are tender and serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r088",
+      "title": "Banana Oat Pancakes",
+      "description": "Naturally sweet 2-base pancakes made from ripe bananas, oats, and egg.",
+      "servings": 2,
+      "time_minutes": 12,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": false,
+      "required": [
+        "banana",
+        "oats",
+        "egg"
+      ],
+      "optional": [
+        "apple"
+      ],
+      "staples": [
+        "butter",
+        "salt",
+        "sugar"
+      ],
+      "steps": [
+        "Blend ripe banana, rolled oats, egg, and a pinch of salt into a smooth batter.",
+        "Heat butter on a non-stick skillet over medium-low heat.",
+        "Pour small ladlefuls and cook 2 minutes per side until golden."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r089",
+      "title": "Spinach Corn Sandwich",
+      "description": "Toasted bread filled with savory garlic-spinach and sweet corn.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Cafe",
+      "vegetarian": true,
+      "required": [
+        "bread",
+        "spinach",
+        "corn"
+      ],
+      "optional": [
+        "garlic",
+        "onion",
+        "green_chilli"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "pepper"
+      ],
+      "steps": [
+        "Saute minced garlic, chopped spinach, and sweet corn in butter with salt and pepper.",
+        "Spoon the warm filling between bread slices.",
+        "Butter the outside and grill on a skillet until crisp and golden."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r090",
+      "title": "Chicken & Avocado Salad Wrap",
+      "description": "Sliced seasoned chicken tossed with creamy avocado, cucumber, and tomato.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": false,
+      "required": [
+        "chicken",
+        "avocado",
+        "lemon"
+      ],
+      "optional": [
+        "cucumber",
+        "tomato",
+        "onion",
+        "bread"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "pepper"
+      ],
+      "steps": [
+        "Season chicken with salt, pepper, and oil; pan-sear until cooked and slice.",
+        "Toss sliced chicken with diced avocado, cucumber, tomato, and lemon juice.",
+        "Serve as a salad bowl or tucked into toasted bread."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r091",
+      "title": "Chickpea & Sweet Potato Curry",
+      "description": "Velvety plant-based curry of chickpeas, sweet potato, and coconut.",
+      "servings": 3,
+      "time_minutes": 28,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "chickpeas",
+        "sweet_potato",
+        "onion",
+        "tomato"
+      ],
+      "optional": [
+        "coconut",
+        "spinach",
+        "garlic",
+        "ginger"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "garam_masala",
+        "cumin"
+      ],
+      "steps": [
+        "Saute onions, ginger, and garlic in oil until golden.",
+        "Add tomatoes, turmeric, cumin, and salt; cook until soft.",
+        "Add cubed sweet potato, chickpeas, and water; simmer 15 minutes until sweet potato is tender.",
+        "Stir in grated coconut and garam masala before serving."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r092",
+      "title": "Paneer & Bell Pepper Pasta",
+      "description": "Fusion pasta tossed with spiced paneer cubes, bell peppers, and tomatoes.",
+      "servings": 2,
+      "time_minutes": 22,
+      "difficulty": "easy",
+      "cuisine": "Fusion",
+      "vegetarian": true,
+      "required": [
+        "pasta",
+        "paneer",
+        "bell_pepper",
+        "tomato"
+      ],
+      "optional": [
+        "onion",
+        "garlic",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "butter",
+        "chilli_powder",
+        "pepper"
+      ],
+      "steps": [
+        "Boil pasta in salted water and drain.",
+        "Pan-sear paneer cubes until golden, then saute garlic, onion, and diced bell pepper.",
+        "Add chopped tomatoes, chilli powder, salt, and pepper; simmer 5 minutes.",
+        "Toss pasta and paneer into the sauce and serve hot."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r093",
+      "title": "Mooli (Radish) Stuffed Toast / Bhurji",
+      "description": "Quick spiced grated radish and paneer saute served on crisp toast.",
+      "servings": 2,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "radish",
+        "paneer",
+        "bread"
+      ],
+      "optional": [
+        "green_chilli",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "turmeric",
+        "cumin"
+      ],
+      "steps": [
+        "Grate radish and squeeze out excess water.",
+        "Saute radish with cumin, turmeric, green chilli, and salt for 4 minutes.",
+        "Add crumbled paneer, cook 2 minutes, and pile onto buttered toasted bread."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r094",
+      "title": "Beetroot & Chickpea Hummus Bowl",
+      "description": "Vibrant pink chickpea-beetroot dip served with cucumber and toasted bread.",
+      "servings": 3,
+      "time_minutes": 15,
+      "difficulty": "easy",
+      "cuisine": "Mediterranean-Fusion",
+      "vegetarian": true,
+      "required": [
+        "chickpeas",
+        "beetroot",
+        "garlic",
+        "lemon"
+      ],
+      "optional": [
+        "cucumber",
+        "bread"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "cumin"
+      ],
+      "steps": [
+        "Boil or roast beetroot until tender, then cool slightly.",
+        "Blend beetroot, chickpeas, garlic, lemon juice, cumin, salt, and oil until silky.",
+        "Serve drizzled with oil alongside cucumber sticks and warm toasted bread."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r095",
+      "title": "Mixed Vegetable Biryani",
+      "description": "Fragrant layered rice cooked with cauliflower, peas, carrot, potato, and spices.",
+      "servings": 4,
+      "time_minutes": 40,
+      "difficulty": "medium",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "cauliflower",
+        "peas",
+        "carrot",
+        "onion"
+      ],
+      "optional": [
+        "potato",
+        "tomato",
+        "ginger",
+        "garlic",
+        "coriander"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "butter",
+        "turmeric",
+        "garam_masala",
+        "cumin"
+      ],
+      "steps": [
+        "Soak rice 20 minutes and parboil in salted water until 75% done.",
+        "Saute onions, ginger, garlic, and tomatoes in oil with turmeric, cumin, and garam masala.",
+        "Add diced cauliflower, carrots, peas, and potatoes; cook 8 minutes until half-tender.",
+        "Layer parboiled rice over the vegetables, dot with butter, cover tightly, and cook on low heat 12 minutes."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r096",
+      "title": "Fresh Coriander Green Chutney",
+      "description": "Vibrant Indian green chutney made with fresh coriander, green chilli, garlic, and lemon.",
+      "servings": 4,
+      "time_minutes": 8,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "coriander",
+        "green_chilli",
+        "lemon"
+      ],
+      "optional": [
+        "garlic",
+        "ginger",
+        "onion"
+      ],
+      "staples": [
+        "salt",
+        "cumin",
+        "water"
+      ],
+      "steps": [
+        "Wash fresh coriander leaves and tender stems thoroughly.",
+        "Blend coriander, green chillies, garlic, ginger, cumin, salt, lemon juice, and a splash of water until smooth.",
+        "Serve chilled as a dip for snacks, chaat, or sandwiches."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r097",
+      "title": "Coriander Lemon Rice",
+      "description": "Fragrant green rice tossed in a fresh coriander-green chilli paste with lemon.",
+      "servings": 2,
+      "time_minutes": 18,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "rice",
+        "coriander",
+        "lemon"
+      ],
+      "optional": [
+        "green_chilli",
+        "garlic",
+        "onion",
+        "peas"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "mustard_seeds",
+        "turmeric"
+      ],
+      "steps": [
+        "Blend coriander leaves, green chilli, and garlic with a splash of water into a bright green paste.",
+        "Heat oil, pop mustard seeds, and saute onions and the coriander paste for 2 minutes.",
+        "Fold in cooked rice, turmeric, salt, and fresh lemon juice; toss gently and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r098",
+      "title": "Pomegranate & Cucumber Raita Salad",
+      "description": "Cooling diced cucumber, tomato, and onion salad with fresh coriander and lemon.",
+      "servings": 2,
+      "time_minutes": 8,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "cucumber",
+        "tomato",
+        "coriander",
+        "lemon"
+      ],
+      "optional": [
+        "onion",
+        "green_chilli",
+        "carrot"
+      ],
+      "staples": [
+        "salt",
+        "cumin",
+        "pepper"
+      ],
+      "steps": [
+        "Finely chop cucumber, tomato, onion, and fresh coriander.",
+        "Toss with roasted cumin, salt, pepper, and lemon juice.",
+        "Serve fresh alongside dal, rice, or biryani."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r099",
+      "title": "Aloo Methi / Spinach & Potato Fry",
+      "description": "Pan-roasted baby potato cubes tossed with garlicky wilted spinach.",
+      "servings": 2,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "potato",
+        "spinach",
+        "garlic"
+      ],
+      "optional": [
+        "onion",
+        "green_chilli",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "oil",
+        "turmeric",
+        "cumin",
+        "chilli_powder"
+      ],
+      "steps": [
+        "Cube potatoes and pan-fry in oil with cumin, turmeric, and salt until crisp and tender.",
+        "Add minced garlic and green chilli, saute 1 minute.",
+        "Fold in chopped spinach and chilli powder; cook 3 minutes until wilted and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r100",
+      "title": "Garlic Butter Chicken & Mushroom Skillet",
+      "description": "Juicy seared chicken and mushrooms glazed in aromatic garlic butter.",
+      "servings": 2,
+      "time_minutes": 20,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": false,
+      "required": [
+        "chicken",
+        "mushroom",
+        "garlic"
+      ],
+      "optional": [
+        "spinach",
+        "lemon",
+        "broccoli"
+      ],
+      "staples": [
+        "salt",
+        "butter",
+        "pepper"
+      ],
+      "steps": [
+        "Season bite-sized chicken pieces with salt and pepper and sear in butter until golden.",
+        "Add sliced mushrooms and cook 5 minutes until browned.",
+        "Stir in minced garlic and spinach (if using), finish with lemon juice, and serve."
+      ],
+      "source": "original"
+    }
+  ]
+}

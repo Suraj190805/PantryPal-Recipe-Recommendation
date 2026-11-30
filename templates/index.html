@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PantryPal — Snap Ingredients. Find Recipes.</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🍳</span>
+        <div>
+          <h1 class="brand-title">PantryPal</h1>
+          <p class="brand-tagline">Snap ingredients. Confirm your basket. Cook something great.</p>
+        </div>
+      </div>
+      <div id="model-status-pill" class="status-pill" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Checking engine…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <!-- Step 1: Capture or Upload Photo -->
+    <section class="card upload-section" aria-labelledby="upload-heading">
+      <div class="section-header">
+        <span class="step-badge">Step 1</span>
+        <h2 id="upload-heading">Photograph or Upload Ingredients</h2>
+      </div>
+
+      <div
+        id="drop-zone"
+        class="drop-zone"
+        role="button"
+        tabindex="0"
+        aria-label="Upload an ingredient photo by dropping a file or clicking to browse"
+      >
+        <input
+          id="file-input"
+          type="file"
+          accept="image/*,.heic,.heif"
+          class="sr-only"
+          aria-label="Choose an image file"
+        />
+        <input
+          id="camera-input"
+          type="file"
+          accept="image/*"
+          capture="environment"
+          class="sr-only"
+          aria-label="Take a still photo with your camera"
+        />
+
+        <div id="upload-placeholder" class="upload-placeholder">
+          <div class="upload-icon" aria-hidden="true">📸</div>
+          <p class="upload-primary">Drop a photo of your counter or ingredients here</p>
+          <p class="upload-secondary">Supports JPG, PNG, WEBP, and iPhone HEIC (up to 10 MB)</p>
+          <div class="upload-actions">
+            <button type="button" id="browse-btn" class="btn btn-primary">
+              Choose Photo
+            </button>
+            <button type="button" id="camera-btn" class="btn btn-secondary">
+              📷 Take Photo
+            </button>
+          </div>
+        </div>
+
+        <div id="preview-container" class="preview-container hidden">
+          <img id="image-preview" alt="Uploaded ingredient preview" />
+          <div class="preview-actions">
+            <button type="button" id="reupload-btn" class="btn btn-outline btn-sm">
+              Change Photo
+            </button>
+            <button type="button" id="analyze-btn" class="btn btn-primary btn-sm">
+              Detect Ingredients
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="predict-loader" class="loader hidden" role="status" aria-live="polite">
+        <span class="spinner" aria-hidden="true"></span>
+        <span>Analyzing photo &amp; calibrating confidence…</span>
+      </div>
+
+      <!-- Detected Predictions with Confidence Badges -->
+      <div id="predictions-panel" class="predictions-panel hidden">
+        <h3>Detected Ingredients</h3>
+        <p class="helper-text">
+          Review the model's predictions below. Uncheck any false positives or add missing items before searching.
+        </p>
+        <ul id="predictions-list" class="predictions-list" aria-label="Detected ingredients with confidence"></ul>
+      </div>
+    </section>
+
+    <!-- Step 2: Confirm & Edit Ingredient Basket -->
+    <section class="card basket-section" aria-labelledby="basket-heading">
+      <div class="section-header">
+        <span class="step-badge">Step 2</span>
+        <h2 id="basket-heading">Confirm Your Ingredients</h2>
+      </div>
+
+      <div class="manual-add-row">
+        <label for="ingredient-input" class="sr-only">Add an ingredient manually</label>
+        <input
+          id="ingredient-input"
+          type="text"
+          list="ingredient-suggestions"
+          placeholder="Add ingredient (e.g. onion, paneer, tomato)…"
+          autocomplete="off"
+        />
+        <datalist id="ingredient-suggestions"></datalist>
+        <button type="button" id="add-ingredient-btn" class="btn btn-secondary">
+          + Add
+        </button>
+      </div>
+
+      <div class="quick-picks" aria-label="Quick-add common ingredients">
+        <span class="quick-label">Quick add:</span>
+        <div id="quick-pick-chips" class="chip-row"></div>
+      </div>
+
+      <div class="basket-box">
+        <div class="basket-header">
+          <span class="basket-title">Selected Basket (<span id="basket-count">0</span>)</span>
+          <button type="button" id="clear-basket-btn" class="text-btn">Clear all</button>
+        </div>
+        <div id="basket-tags" class="basket-tags" aria-live="polite">
+          <p class="empty-basket-msg">No ingredients selected yet. Upload a photo or add items above.</p>
+        </div>
+      </div>
+
+      <div class="staples-note">
+        <strong>Note:</strong> Common pantry staples (<span id="staples-list">salt, oil, water, pepper, sugar, butter</span>) are assumed available and never block a recipe match.
+      </div>
+
+      <div class="search-controls">
+        <div class="filter-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="veg-only-toggle" />
+            <span>Vegetarian only</span>
+          </label>
+        </div>
+        <button type="button" id="find-recipes-btn" class="btn btn-primary btn-lg" disabled>
+          Find Matching Recipes
+        </button>
+      </div>
+    </section>
+
+    <!-- Step 3: Recipe Results -->
+    <section id="results-section" class="results-section hidden" aria-labelledby="results-heading">
+      <div class="results-summary-bar">
+        <h2 id="results-heading">Recipe Matches</h2>
+        <div id="results-stats" class="results-stats"></div>
+      </div>
+
+      <div id="match-loader" class="loader hidden" role="status" aria-live="polite">
+        <span class="spinner" aria-hidden="true"></span>
+        <span>Finding the best recipes for your pantry…</span>
+      </div>
+
+      <div id="exact-matches-group" class="match-group">
+        <h3 class="group-title">
+          <span class="dot dot-exact" aria-hidden="true"></span>
+          Ready to Cook (Exact Matches)
+        </h3>
+        <div id="exact-recipes-grid" class="recipes-grid"></div>
+      </div>
+
+      <div id="near-matches-group" class="match-group">
+        <h3 class="group-title">
+          <span class="dot dot-near" aria-hidden="true"></span>
+          Almost There (Missing 1–2 Ingredients)
+        </h3>
+        <div id="near-recipes-grid" class="recipes-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Recipe Detail Modal -->
+  <div
+    id="recipe-modal"
+    class="modal hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button type="button" id="modal-close-btn" class="modal-close" aria-label="Close recipe details">
+        ✕
+      </button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="assertive"></div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body>
+</html>

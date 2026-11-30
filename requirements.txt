@@ -1,0 +1,24 @@
+# PantryPal - Ingredient Recognition & Recipe Matching
+# Core framework
+flask>=3.0
+flask-cors
+
+# ML / Deep Learning
+torch>=2.0
+torchvision>=0.15
+onnxruntime
+open-clip-torch
+opencv-python
+
+# Image processing
+Pillow>=10.0
+pillow-heif
+
+# Scientific computing
+numpy
+
+# Production server
+gunicorn
+
+# Testing
+pytest
