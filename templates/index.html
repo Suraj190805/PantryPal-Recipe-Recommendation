@@ -3,182 +3,348 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PantryPal — Snap Ingredients. Find Recipes.</title>
+  <title>PantryPal — Kitchen-to-Table Recipe Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
 </head>
 <body>
+  <!-- Editorial Masthead -->
   <header class="site-header">
     <div class="container header-inner">
-      <div class="brand">
-        <span class="brand-icon" aria-hidden="true">🍳</span>
-        <div>
-          <h1 class="brand-title">PantryPal</h1>
-          <p class="brand-tagline">Snap ingredients. Confirm your basket. Cook something great.</p>
+      <a href="#" class="brand" aria-label="PantryPal Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M11 20c0 3.866 3.134 7 7 7s7-3.134 7-7H11Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M9 20h18M15 13c0-1.5 1-2.5 1-4M19 14c0-1.5 1-2.5 1-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">PantryPal</span>
+          <span class="brand-tagline">Home Kitchen Index</span>
         </div>
-      </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#workspace" class="nav-link">Pantry Scanner</a>
+        <a href="#results-section" id="nav-matches-link" class="nav-link hidden">Your Matches</a>
+        <a href="#explore-section" class="nav-link">Recipe Archive</a>
+      </nav>
+
       <div id="model-status-pill" class="status-pill" aria-live="polite">
         <span class="status-dot" aria-hidden="true"></span>
-        <span>Checking engine…</span>
+        <span>Connecting…</span>
       </div>
     </div>
   </header>
 
-  <main class="container main-layout">
-    <!-- Step 1: Capture or Upload Photo -->
-    <section class="card upload-section" aria-labelledby="upload-heading">
-      <div class="section-header">
-        <span class="step-badge">Step 1</span>
-        <h2 id="upload-heading">Photograph or Upload Ingredients</h2>
-      </div>
-
-      <div
-        id="drop-zone"
-        class="drop-zone"
-        role="button"
-        tabindex="0"
-        aria-label="Upload an ingredient photo by dropping a file or clicking to browse"
-      >
-        <input
-          id="file-input"
-          type="file"
-          accept="image/*,.heic,.heif"
-          class="sr-only"
-          aria-label="Choose an image file"
-        />
-        <input
-          id="camera-input"
-          type="file"
-          accept="image/*"
-          capture="environment"
-          class="sr-only"
-          aria-label="Take a still photo with your camera"
-        />
-
-        <div id="upload-placeholder" class="upload-placeholder">
-          <div class="upload-icon" aria-hidden="true">📸</div>
-          <p class="upload-primary">Drop a photo of your counter or ingredients here</p>
-          <p class="upload-secondary">Supports JPG, PNG, WEBP, and iPhone HEIC (up to 10 MB)</p>
-          <div class="upload-actions">
-            <button type="button" id="browse-btn" class="btn btn-primary">
-              Choose Photo
-            </button>
-            <button type="button" id="camera-btn" class="btn btn-secondary">
-              📷 Take Photo
-            </button>
-          </div>
-        </div>
-
-        <div id="preview-container" class="preview-container hidden">
-          <img id="image-preview" alt="Uploaded ingredient preview" />
-          <div class="preview-actions">
-            <button type="button" id="reupload-btn" class="btn btn-outline btn-sm">
-              Change Photo
-            </button>
-            <button type="button" id="analyze-btn" class="btn btn-primary btn-sm">
-              Detect Ingredients
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <div id="predict-loader" class="loader hidden" role="status" aria-live="polite">
-        <span class="spinner" aria-hidden="true"></span>
-        <span>Analyzing photo &amp; calibrating confidence…</span>
-      </div>
-
-      <!-- Detected Predictions with Confidence Badges -->
-      <div id="predictions-panel" class="predictions-panel hidden">
-        <h3>Detected Ingredients</h3>
-        <p class="helper-text">
-          Review the model's predictions below. Uncheck any false positives or add missing items before searching.
+  <!-- Sunlit Editorial Hero with Animated Food Still-Life -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-kicker">Everyday Cooking · <span id="hero-recipe-count">100</span> Tested Recipes</p>
+        <h1 class="hero-title">
+          Cook something <em>honest</em> with what’s already on your counter.
+        </h1>
+        <p class="hero-lead">
+          Photograph your fresh produce or build a quick pantry list. We match your ingredients
+          against real, home-cooked recipes—showing what’s ready now and smart swaps when you’re one item short.
         </p>
-        <ul id="predictions-list" class="predictions-list" aria-label="Detected ingredients with confidence"></ul>
-      </div>
-    </section>
-
-    <!-- Step 2: Confirm & Edit Ingredient Basket -->
-    <section class="card basket-section" aria-labelledby="basket-heading">
-      <div class="section-header">
-        <span class="step-badge">Step 2</span>
-        <h2 id="basket-heading">Confirm Your Ingredients</h2>
-      </div>
-
-      <div class="manual-add-row">
-        <label for="ingredient-input" class="sr-only">Add an ingredient manually</label>
-        <input
-          id="ingredient-input"
-          type="text"
-          list="ingredient-suggestions"
-          placeholder="Add ingredient (e.g. onion, paneer, tomato)…"
-          autocomplete="off"
-        />
-        <datalist id="ingredient-suggestions"></datalist>
-        <button type="button" id="add-ingredient-btn" class="btn btn-secondary">
-          + Add
-        </button>
-      </div>
-
-      <div class="quick-picks" aria-label="Quick-add common ingredients">
-        <span class="quick-label">Quick add:</span>
-        <div id="quick-pick-chips" class="chip-row"></div>
-      </div>
-
-      <div class="basket-box">
-        <div class="basket-header">
-          <span class="basket-title">Selected Basket (<span id="basket-count">0</span>)</span>
-          <button type="button" id="clear-basket-btn" class="text-btn">Clear all</button>
-        </div>
-        <div id="basket-tags" class="basket-tags" aria-live="polite">
-          <p class="empty-basket-msg">No ingredients selected yet. Upload a photo or add items above.</p>
+        <div class="hero-actions">
+          <a href="#workspace" class="btn btn-primary">Start with your pantry</a>
+          <a href="#explore-section" class="btn btn-ghost">Browse the archive</a>
         </div>
       </div>
 
-      <div class="staples-note">
-        <strong>Note:</strong> Common pantry staples (<span id="staples-list">salt, oil, water, pepper, sugar, butter</span>) are assumed available and never block a recipe match.
+      <!-- Animated Food Still-Life Stage -->
+      <div class="hero-stage" aria-hidden="true">
+        <div class="stage-backdrop"></div>
+
+        <!-- Floating Ingredient: Tomato -->
+        <svg class="float-item item-tomato" viewBox="0 0 80 80" fill="none">
+          <circle cx="40" cy="44" r="24" fill="#D64933"/>
+          <ellipse cx="32" cy="36" rx="7" ry="4" transform="rotate(-25 32 36)" fill="#EB7A67" opacity="0.7"/>
+          <path d="M40 20c-2-5-7-7-11-5 4 2 6 5 7 7-4-1-8 1-10 4 4-1 8 0 11 2-1 3 0 6 3 8 1-3 2-6 4-8 3-2 7-2 11-1-3-3-7-4-11-3 2-3 5-5 8-6-4-2-9 0-12 2Z" fill="#3B6E4C"/>
+        </svg>
+
+        <!-- Floating Ingredient: Lemon Wedge -->
+        <svg class="float-item item-lemon" viewBox="0 0 76 76" fill="none">
+          <path d="M14 48C14 31.431 27.431 18 44 18c8 0 14 3 19 8L22 67c-5-5-8-11-8-19Z" fill="#F2C94C"/>
+          <path d="M20 47c0-13.255 10.745-24 24-24 5.5 0 10.2 1.8 14 4.8L24.8 61C21.8 57.2 20 52.5 20 47Z" fill="#FFF7D6"/>
+          <path d="M42 26v18l-15 10M42 44l12-12" stroke="#F2C94C" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+
+        <!-- Floating Ingredient: Garlic Bulb -->
+        <svg class="float-item item-garlic" viewBox="0 0 72 72" fill="none">
+          <path d="M36 12c0 6-3 10-7 13-7 5-11 12-11 20 0 9 8 15 18 15s18-6 18-15c0-8-4-15-11-20-4-3-7-7-7-13Z" fill="#F5EFE6" stroke="#D9CEBE" stroke-width="1.5"/>
+          <path d="M36 22c-4 8-6 18-4 36M36 22c4 8 6 18 4 36" stroke="#DFD5C6" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+
+        <!-- Floating Ingredient: Herb Leaf -->
+        <svg class="float-item item-herb" viewBox="0 0 64 64" fill="none">
+          <path d="M14 48C16 26 30 14 50 14c0 20-12 34-36 34Z" fill="#3A6B4C"/>
+          <path d="M14 48C26 36 36 26 48 16" stroke="#A3C9AE" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+
+        <!-- Centerpiece: Simmering Copper Pot with Rising Steam -->
+        <svg class="centerpiece-pot" viewBox="0 0 240 220" fill="none">
+          <!-- Rising Steam Wisps -->
+          <path class="steam steam-1" d="M88 78c-6-10 6-18 0-28-4-7 2-14 6-18" stroke="#C84B31" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+          <path class="steam steam-2" d="M120 72c-7-12 7-20 0-32-5-8 2-15 7-20" stroke="#2D5A3C" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+          <path class="steam steam-3" d="M152 80c-5-10 6-17 0-27-4-7 2-13 5-17" stroke="#C84B31" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+
+          <!-- Soft Shadow -->
+          <ellipse cx="120" cy="188" rx="74" ry="12" fill="#E3DACB"/>
+
+          <!-- Pot Handles -->
+          <path d="M48 118c-12 0-16 6-16 12s4 12 16 12" stroke="#9E472A" stroke-width="4" stroke-linecap="round"/>
+          <path d="M192 118c12 0 16 6 16 12s-4 12-16 12" stroke="#9E472A" stroke-width="4" stroke-linecap="round"/>
+
+          <!-- Pot Body -->
+          <path d="M48 106h144v46c0 18-16 32-36 32H84c-20 0-36-14-36-32v-46Z" fill="#C85A38"/>
+          <path d="M48 106h144v10H48v-10Z" fill="#DF7857"/>
+          <path d="M62 126c0 22 6 38 18 46" stroke="#E89276" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+
+          <!-- Simmering Soup / Curry Surface -->
+          <ellipse cx="120" cy="106" rx="72" ry="16" fill="#E69A3A"/>
+          <ellipse cx="120" cy="106" rx="64" ry="12" fill="#F2B14B"/>
+          <!-- Garnish & Bubbles -->
+          <circle class="simmer-bubble b1" cx="98" cy="105" r="4" fill="#FFF3D1" opacity="0.8"/>
+          <circle class="simmer-bubble b2" cx="136" cy="108" r="3" fill="#FFF3D1" opacity="0.8"/>
+          <path d="M114 103c4-3 10-2 12 2-4 3-10 2-12-2Z" fill="#3A6B4C"/>
+          <path d="M122 108c3-3 8-2 10 1-3 3-8 2-10-1Z" fill="#2D5A3C"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <!-- Pantry Workspace -->
+    <section id="workspace" class="workspace-grid" aria-label="Ingredient scanner and pantry basket">
+      <!-- Upload / Camera Card -->
+      <div class="card upload-section" aria-labelledby="upload-heading">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <div>
+            <h2 id="upload-heading">Photograph your ingredients</h2>
+            <p class="section-sub">Drop a photo of your counter or snap one on mobile</p>
+          </div>
+        </div>
+
+        <div
+          id="drop-zone"
+          class="drop-zone"
+          role="button"
+          tabindex="0"
+          aria-label="Upload an ingredient photo by dropping a file or clicking to browse"
+        >
+          <input
+            id="file-input"
+            type="file"
+            accept="image/*,.heic,.heif"
+            class="sr-only"
+            aria-label="Choose an image file"
+          />
+          <input
+            id="camera-input"
+            type="file"
+            accept="image/*"
+            capture="environment"
+            class="sr-only"
+            aria-label="Take a still photo with your camera"
+          />
+
+          <div id="upload-placeholder" class="upload-placeholder">
+            <div class="upload-icon-ring" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </div>
+            <p class="upload-primary">Drag an ingredient photo here</p>
+            <p class="upload-secondary">JPG, PNG, WEBP, or iPhone HEIC · Max 10 MB</p>
+            <div class="upload-actions">
+              <button type="button" id="browse-btn" class="btn btn-primary btn-sm">
+                Choose Photo
+              </button>
+              <button type="button" id="camera-btn" class="btn btn-outline btn-sm">
+                Use Camera
+              </button>
+            </div>
+          </div>
+
+          <div id="preview-container" class="preview-container hidden">
+            <img id="image-preview" alt="Uploaded ingredient preview" />
+            <div class="preview-actions">
+              <button type="button" id="reupload-btn" class="btn btn-outline btn-sm">
+                Replace Photo
+              </button>
+              <button type="button" id="analyze-btn" class="btn btn-primary btn-sm">
+                Re-scan Photo
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="predict-loader" class="loader hidden" role="status" aria-live="polite">
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Identifying ingredients…</span>
+        </div>
+
+        <div id="predictions-panel" class="predictions-panel hidden">
+          <div class="predictions-header">
+            <h3>Detected from photo</h3>
+            <span class="helper-note">Uncheck any false positives</span>
+          </div>
+          <ul id="predictions-list" class="predictions-list" aria-label="Detected ingredients with confidence"></ul>
+        </div>
       </div>
 
-      <div class="search-controls">
-        <div class="filter-group">
+      <!-- Basket Card -->
+      <div class="card basket-section" aria-labelledby="basket-heading">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <div>
+            <h2 id="basket-heading">Confirm your pantry basket</h2>
+            <p class="section-sub">Add or remove ingredients before matching recipes</p>
+          </div>
+        </div>
+
+        <div class="manual-add-row">
+          <label for="ingredient-input" class="sr-only">Add an ingredient manually</label>
+          <input
+            id="ingredient-input"
+            type="text"
+            list="ingredient-suggestions"
+            placeholder="Add an ingredient (e.g. onion, paneer, tomato)…"
+            autocomplete="off"
+          />
+          <datalist id="ingredient-suggestions"></datalist>
+          <button type="button" id="add-ingredient-btn" class="btn btn-dark">
+            Add
+          </button>
+        </div>
+
+        <div class="quick-picks" aria-label="Quick-add common ingredients">
+          <span class="quick-label">Quick add</span>
+          <div id="quick-pick-chips" class="chip-row"></div>
+        </div>
+
+        <div class="basket-box">
+          <div class="basket-header">
+            <span class="basket-title">In your basket (<span id="basket-count">0</span>)</span>
+            <button type="button" id="clear-basket-btn" class="text-btn">Clear</button>
+          </div>
+          <div id="basket-tags" class="basket-tags" aria-live="polite">
+            <p class="empty-basket-msg">Your basket is empty. Upload a photo or pick ingredients above.</p>
+          </div>
+        </div>
+
+        <p class="staples-note">
+          <strong>Always assumed on hand:</strong>
+          <span id="staples-list">salt, oil, water, pepper, sugar, butter</span>
+        </p>
+
+        <div class="search-controls">
           <label class="checkbox-label">
             <input type="checkbox" id="veg-only-toggle" />
             <span>Vegetarian only</span>
           </label>
+          <button type="button" id="find-recipes-btn" class="btn btn-primary btn-lg" disabled>
+            Find Matching Recipes
+          </button>
         </div>
-        <button type="button" id="find-recipes-btn" class="btn btn-primary btn-lg" disabled>
-          Find Matching Recipes
-        </button>
       </div>
     </section>
 
-    <!-- Step 3: Recipe Results -->
+    <!-- Recipe Match Results -->
     <section id="results-section" class="results-section hidden" aria-labelledby="results-heading">
       <div class="results-summary-bar">
-        <h2 id="results-heading">Recipe Matches</h2>
+        <div>
+          <span class="section-kicker">Matched to your basket</span>
+          <h2 id="results-heading">Recipes you can make</h2>
+        </div>
         <div id="results-stats" class="results-stats"></div>
       </div>
 
       <div id="match-loader" class="loader hidden" role="status" aria-live="polite">
         <span class="spinner" aria-hidden="true"></span>
-        <span>Finding the best recipes for your pantry…</span>
+        <span>Matching recipes…</span>
       </div>
 
       <div id="exact-matches-group" class="match-group">
-        <h3 class="group-title">
-          <span class="dot dot-exact" aria-hidden="true"></span>
-          Ready to Cook (Exact Matches)
-        </h3>
+        <div class="group-header">
+          <h3 class="group-title">
+            <span class="dot dot-exact" aria-hidden="true"></span>
+            Ready to Cook Now
+          </h3>
+          <span class="group-hint">Every required ingredient is in your basket</span>
+        </div>
         <div id="exact-recipes-grid" class="recipes-grid"></div>
       </div>
 
       <div id="near-matches-group" class="match-group">
-        <h3 class="group-title">
-          <span class="dot dot-near" aria-hidden="true"></span>
-          Almost There (Missing 1–2 Ingredients)
-        </h3>
+        <div class="group-header">
+          <h3 class="group-title">
+            <span class="dot dot-near" aria-hidden="true"></span>
+            Almost There (1–2 ingredients short)
+          </h3>
+          <span class="group-hint">Includes pantry substitution suggestions</span>
+        </div>
         <div id="near-recipes-grid" class="recipes-grid"></div>
       </div>
     </section>
+
+    <!-- Explore Recipe Archive -->
+    <section id="explore-section" class="explore-section" aria-labelledby="explore-heading">
+      <div class="explore-header">
+        <div>
+          <span class="section-kicker">Recipe Archive</span>
+          <h2 id="explore-heading">Explore the kitchen index</h2>
+          <p class="section-sub">Filter by diet, time, or difficulty. Click any dish for ingredients and steps.</p>
+        </div>
+
+        <div class="explore-search-wrap">
+          <label for="catalog-search" class="sr-only">Search recipes by name</label>
+          <input
+            id="catalog-search"
+            type="search"
+            class="catalog-search"
+            placeholder="Search dishes or ingredients…"
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <div class="catalog-filters" role="tablist" aria-label="Filter recipes">
+        <button type="button" class="filter-pill active" data-filter="all">All</button>
+        <button type="button" class="filter-pill" data-filter="veg">Vegetarian</button>
+        <button type="button" class="filter-pill" data-filter="quick">Under 20 min</button>
+        <button type="button" class="filter-pill" data-filter="easy">Easy</button>
+        <button type="button" class="filter-pill" data-filter="medium">Medium</button>
+      </div>
+
+      <div id="catalog-grid" class="recipes-grid">
+        <div class="empty-state">Loading recipes…</div>
+      </div>
+
+      <div id="catalog-pagination" class="catalog-pagination hidden">
+        <button type="button" id="catalog-prev-btn" class="btn btn-outline btn-sm">Previous</button>
+        <span id="catalog-page-info" class="page-info">Page 1</span>
+        <button type="button" id="catalog-next-btn" class="btn btn-outline btn-sm">Next</button>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">PantryPal — Home Kitchen Index</span>
+      <span class="footer-note">Rule-based recipe matching paired with calibrated ingredient vision.</span>
+    </div>
+  </footer>
 
   <!-- Recipe Detail Modal -->
   <div
