@@ -91,7 +91,8 @@ _CLIP_PROMPTS: dict[str, list[str]] = {
     ],
     "coriander": [
         "a photo of fresh coriander cilantro leaves",
-        "fresh green herbs or basil leaves",
+        "a bunch of fresh cilantro or coriander stems",
+        "fresh green herbs or parsley leaves",
     ],
     "brinjal": [
         "a photo of a purple eggplant brinjal",
@@ -207,7 +208,7 @@ _CLIP_PROMPTS: dict[str, list[str]] = {
     ],
     "chickpeas": [
         "a photo of dry or cooked chickpeas chana",
-        "garbanzo beans",
+        "a bowl of chickpeas or garbanzo beans",
     ],
     "lentils": [
         "a photo of dry red, yellow, or green lentils dal",
@@ -224,6 +225,46 @@ _CLIP_PROMPTS: dict[str, list[str]] = {
     "oats": [
         "a photo of rolled oats or oatmeal flakes",
         "dry oat grains",
+    ],
+    "grapes": [
+        "a photo of fresh green or red grapes",
+        "a bunch of grapes",
+    ],
+    "kiwi": [
+        "a photo of fresh brown kiwi fruit",
+        "halved green kiwi fruit",
+    ],
+    "lettuce": [
+        "a photo of fresh green lettuce leaves",
+        "crisp lettuce head",
+    ],
+    "orange": [
+        "a photo of fresh orange citrus fruit",
+        "whole or sliced oranges",
+    ],
+    "pear": [
+        "a photo of fresh green or yellow pears",
+        "whole pear fruit",
+    ],
+    "pineapple": [
+        "a photo of a whole fresh pineapple",
+        "sliced yellow pineapple",
+    ],
+    "pomegranate": [
+        "a photo of a red pomegranate fruit",
+        "halved pomegranate with ruby seeds",
+    ],
+    "soy_beans": [
+        "a photo of soy beans or edamame",
+        "dry soybeans",
+    ],
+    "turnip": [
+        "a photo of white and purple turnip vegetable",
+        "fresh raw turnips",
+    ],
+    "watermelon": [
+        "a photo of a fresh watermelon",
+        "sliced red watermelon",
     ],
     OTHER_CLASS_NAME: [
         "an empty white or checkerboard background",

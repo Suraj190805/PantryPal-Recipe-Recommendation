@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "last_updated": "2026-11-30",
-  "total_recipes": 100,
+  "total_recipes": 104,
   "recipes": [
     {
       "id": "r001",
@@ -3278,6 +3278,131 @@
         "Season bite-sized chicken pieces with salt and pepper and sear in butter until golden.",
         "Add sliced mushrooms and cook 5 minutes until browned.",
         "Stir in minced garlic and spinach (if using), finish with lemon juice, and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r101",
+      "title": "Tropical Fruit Chaat",
+      "description": "Refreshing spiced Indian-style fruit bowl tossed with lemon and roasted cumin.",
+      "servings": 2,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "pineapple",
+        "watermelon",
+        "pomegranate"
+      ],
+      "optional": [
+        "kiwi",
+        "grapes",
+        "lemon"
+      ],
+      "staples": [
+        "salt",
+        "sugar",
+        "pepper"
+      ],
+      "steps": [
+        "Dice pineapple and watermelon into bite-sized cubes and place in a chilled bowl.",
+        "Scatter fresh pomegranate arils, sliced kiwi, and halved grapes on top.",
+        "Squeeze fresh lemon juice, sprinkle a pinch of salt and pepper, toss gently, and serve chilled."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r102",
+      "title": "Citrus Orchard Salad",
+      "description": "Crisp lettuce greens tossed with juicy orange segments, sliced pear, grapes, and kiwi.",
+      "servings": 2,
+      "time_minutes": 12,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "lettuce",
+        "orange",
+        "pear"
+      ],
+      "optional": [
+        "grapes",
+        "kiwi",
+        "pomegranate",
+        "lemon"
+      ],
+      "staples": [
+        "oil",
+        "salt",
+        "pepper"
+      ],
+      "steps": [
+        "Tear washed lettuce leaves into a salad bowl.",
+        "Add segmented orange, thinly sliced pear, halved grapes, and kiwi slices.",
+        "Whisk olive oil, lemon juice, salt, and pepper; drizzle over the salad and toss lightly."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r103",
+      "title": "Spiced Turnip & Soy Bean Stir-Fry",
+      "description": "Savory home-style sabzi pairing tender turnip cubes with protein-rich soy beans.",
+      "servings": 3,
+      "time_minutes": 25,
+      "difficulty": "easy",
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "required": [
+        "turnip",
+        "soy_beans",
+        "onion"
+      ],
+      "optional": [
+        "garlic",
+        "ginger",
+        "coriander",
+        "tomato"
+      ],
+      "staples": [
+        "oil",
+        "salt",
+        "turmeric"
+      ],
+      "steps": [
+        "Soak and boil soy beans until tender, then drain. Peel and cube the turnips.",
+        "Saute chopped onion, ginger, and garlic in oil until golden.",
+        "Add turnip cubes, turmeric, and salt; cover and cook 10 minutes until tender.",
+        "Fold in boiled soy beans, cook 4 minutes to absorb spices, garnish with coriander, and serve."
+      ],
+      "source": "original"
+    },
+    {
+      "id": "r104",
+      "title": "Crisp Watermelon & Cucumber Lettuce Bowl",
+      "description": "Cooling summer salad combining sweet watermelon, crunchy cucumber, and zesty lemon.",
+      "servings": 2,
+      "time_minutes": 10,
+      "difficulty": "easy",
+      "cuisine": "Global",
+      "vegetarian": true,
+      "required": [
+        "watermelon",
+        "cucumber",
+        "lettuce"
+      ],
+      "optional": [
+        "lemon",
+        "pomegranate"
+      ],
+      "staples": [
+        "salt",
+        "pepper"
+      ],
+      "steps": [
+        "Arrange torn crisp lettuce and sliced cucumber in a serving bowl.",
+        "Top with chilled watermelon cubes and pomegranate arils if using.",
+        "Finish with a squeeze of fresh lemon juice, salt, and cracked black pepper."
       ],
       "source": "original"
     }

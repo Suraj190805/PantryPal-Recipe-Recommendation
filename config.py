@@ -38,7 +38,7 @@ ALLOWED_MIME_TYPES: Final[frozenset[str]] = frozenset(
 # ── ML / Inference ──────────────────────────────────────────────────
 CONFIDENCE_THRESHOLD: Final[float] = 0.6
 
-# 40 target ingredient classes  (+  "other/not_food" appended at index 40)
+# 50 target ingredient classes  (+  "other/not_food" appended at index 50)
 INGREDIENT_CLASSES: Final[list[str]] = [
     "onion",
     "tomato",
@@ -80,6 +80,16 @@ INGREDIENT_CLASSES: Final[list[str]] = [
     "pasta",
     "chicken",
     "oats",
+    "grapes",
+    "kiwi",
+    "lettuce",
+    "orange",
+    "pear",
+    "pineapple",
+    "pomegranate",
+    "soy_beans",
+    "turnip",
+    "watermelon",
 ]
 
 NUM_CLASSES: Final[int] = len(INGREDIENT_CLASSES) + 1  # +1 for "other/not_food"
